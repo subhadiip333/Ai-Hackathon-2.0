@@ -15,6 +15,9 @@ from backend.utils.config import get_settings
 from backend.database.db import engine, Base
 from backend.routes import auth, users, ai
 
+from backend.utils.ssl_fix import apply_ssl_fixes
+apply_ssl_fixes()
+
 # ── Import all models so SQLAlchemy sees them before create_all ───
 from backend.models import user  # noqa: F401
 

@@ -5,6 +5,9 @@
 # ─────────────────────────────────────────────
 import streamlit as st
 
+from frontend.utils.ssl_fix import apply_ssl_fixes
+apply_ssl_fixes()
+
 # ── Page config (must be first Streamlit call) ────────────────────
 st.set_page_config(
     page_title="AI Hackathon Auth",

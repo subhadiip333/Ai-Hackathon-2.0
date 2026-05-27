@@ -24,6 +24,14 @@ class Settings(BaseSettings):
     # CORS
     ALLOWED_ORIGINS: str = "http://localhost:8501,http://127.0.0.1:8501"
 
+    # Azure OpenAI settings
+    AZURE_OPENAI_API_KEY: str = ""
+    AZURE_OPENAI_ENDPOINT: str = ""
+    AZURE_OPENAI_API_VERSION: str = "2024-02-01"
+    AZURE_OPENAI_DEPLOYMENT_NAME: str = "genailab-maas-DeepSeek-V3-0324"
+    AZURE_OPENAI_EMBEDDING_DEPLOYMENT_NAME: str = "genailab-maas-text-embedding-3-large"
+
+
     @property
     def origins_list(self) -> list[str]:
         return [o.strip() for o in self.ALLOWED_ORIGINS.split(",")]
